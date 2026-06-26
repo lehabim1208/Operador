@@ -1,0 +1,6 @@
+{
+  "name": "Registro de Operador",
+  "description": "Aplicación para el registro diario de operadores de SmartGo en tiendas de formato de negocio.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
